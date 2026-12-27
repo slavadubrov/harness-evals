@@ -14,7 +14,7 @@ harness-evals = "harness_evals.cli:main"
 Source = "https://github.com/slavadubrov/harness-evals"
 
 [dependency-groups]
-dev = ["pytest>=8.3", "ruff>=0.6"]
+dev = ["pyrefly", "skylos", "pytest>=8.3", "ruff>=0.6"]
 
 [build-system]
 requires = ["hatchling"]
@@ -29,3 +29,6 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.uv]
+exclude-newer = "7 days"
