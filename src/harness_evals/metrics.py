@@ -12,6 +12,7 @@ import random
 import statistics
 from collections import defaultdict
 from collections.abc import Callable, Iterable, Mapping, Sequence
+from decimal import Decimal
 from math import ceil, comb, isfinite
 from typing import Any
 
@@ -95,10 +96,12 @@ def bootstrap(
 
 def percentile(xs: Sequence[float], p: float) -> float | None:
     """Nearest-rank percentile; None for an empty list."""
+    if not 0 <= p <= 100:
+        raise ValueError("p must be between 0 and 100")
     if not xs:
         return None
     s = sorted(xs)
-    return s[max(0, ceil(p / 100 * len(s)) - 1)]
+    return s[max(0, ceil(Decimal(str(p)) * len(s) / 100) - 1)]
 
 
 def cost_per_task(grades: list[Grade]) -> float | None:

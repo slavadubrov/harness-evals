@@ -1,5 +1,14 @@
 # harness-evals
 
+![Compare two agents on the same tasks. Use case, observed actions, comparison.](docs/workflow.svg)
+
+With [uv](https://docs.astral.sh/uv/) and Make, run these commands from the repository root. Python 3.14 is the default.
+
+```sh
+make setup
+uv run --locked python examples/refund_desk.py out
+```
+
 A small Python library for evaluating an agent harness or a workflow with the model held
 fixed. You describe your use case as tasks with checks, connect each harness through a
 short adapter, and get repeated-run metrics with intervals: success, reliability, cost,

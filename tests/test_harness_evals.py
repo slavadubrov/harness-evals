@@ -65,6 +65,17 @@ def grades_for(pattern: dict[str, list[bool]], harness="h", cost=0.001):
     return uc, uc.grade(eps)
 
 
+def test_percentile_boundary_ranks():
+    from harness_evals.metrics import percentile
+
+    values = list(range(1, 101))
+    assert [percentile(values, p) for p in (0, 14, 100)] == [1, 14, 100]
+    assert percentile(list(range(1, 751)), 4.4) == 33
+    for p in (-1, 101, float("nan")):
+        with pytest.raises(ValueError):
+            percentile(values, p)
+
+
 def test_pass_hat_k_and_pass_at_k_use_the_unbiased_estimators():
     _, gs = grades_for({"a": [True, True, False, False]})
     assert isclose(pass_hat_k(gs, 2), 1 / 6)  # C(2,2)/C(4,2)
