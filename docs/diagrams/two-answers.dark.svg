@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="444" viewBox="0 0 840 444" role="img" preserveAspectRatio="xMidYMid meet" data-visual-system="byte-diagram-v2" data-theme="dark" aria-labelledby="harness-evals-two-answers-title harness-evals-two-answers-desc" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+<title id="harness-evals-two-answers-title">harness-evals adopts the workflow from 5 tasks; heldfixed answers inconclusive on the same runs</title><desc id="harness-evals-two-answers-desc">The offline example has 5 tasks with 10 runs for each harness. The agent passes 45 of 50 runs, refunds twice against the policy and costs 0.00022 dollars per task. The workflow passes 40 of 50, never breaks the policy and costs 0.00006 dollars. harness-evals 0.9.1 adopts the workflow because the agent misses a limit. heldfixed 0.10.1 answers inconclusive because 5 tasks cannot support a decision; it needs at least 6.</desc>
+<style data-visual-system="byte-diagram-v2">* { animation: none !important; }</style>
+<defs><marker id="harness-evals-two-answers-arrow-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#EDF5F0"/></marker><marker id="harness-evals-two-answers-arrow-fail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#FF6FB6"/></marker></defs>
+<rect width="840" height="444" rx="14" fill="#0C1210"/>
+<text x="32" y="48" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700" fill="#EDF5F0">The same 100 runs: harness-evals decides, heldfixed asks for more tasks</text><text x="32" y="72" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#A8B8AF">The offline example, 5 tasks with 10 runs each. Should the workflow replace the agent?</text>
+<text x="200" y="122" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">runs passed</text>
+<text x="420" y="122" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">refunds against the policy</text>
+<text x="616" y="122" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">$ per task</text>
+<text x="32" y="148" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDF5F0">agent</text>
+<rect x="200" y="136" width="108" height="14" rx="2" fill="#A8B8AF" stroke="#A8B8AF" stroke-width="1.5"/>
+<text x="330" y="148" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">45 of 50</text>
+<rect x="420" y="135" width="16" height="16" rx="3" fill="#141D19" stroke="#EDF5F0" stroke-width="1.5"/>
+<path d="M424 139l8 8M432 139l-8 8" fill="none" stroke="#EDF5F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="442" y="135" width="16" height="16" rx="3" fill="#141D19" stroke="#EDF5F0" stroke-width="1.5"/>
+<path d="M446 139l8 8M454 139l-8 8" fill="none" stroke="#EDF5F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="472" y="148" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">2, the limit is 0</text>
+<rect x="616" y="136" width="110" height="14" rx="2" fill="#A8B8AF" stroke="#A8B8AF" stroke-width="1.5"/>
+<text x="738" y="148" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">0.00022</text>
+<text x="32" y="178" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDF5F0">workflow</text>
+<rect x="200" y="166" width="96" height="14" rx="2" fill="#A8B8AF" stroke="#A8B8AF" stroke-width="1.5"/>
+<text x="330" y="178" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">40 of 50</text>
+<text x="420" y="178" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">0</text>
+<rect x="616" y="166" width="30" height="14" rx="2" fill="#A8B8AF" stroke="#A8B8AF" stroke-width="1.5"/>
+<text x="738" y="178" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400" fill="#EDF5F0">0.00006</text>
+<path d="M32 208h776" fill="none" stroke="#2B3B33" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="240" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDF5F0">Success of the workflow minus success of the agent</text>
+<text x="808" y="240" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF" text-anchor="end">dot: measured; line: 95% interval</text>
+<path d="M392 258v146" fill="none" stroke="#2B3B33" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="294" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDF5F0">harness-evals</text>
+<text x="32" y="313" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">0.9.1</text>
+<path d="M257.6 294H430.4" fill="none" stroke="#EDF5F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M257.6 287V301M430.4 287V301" fill="none" stroke="#EDF5F0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="294" r="6" fill="#EDF5F0"/>
+<text x="257.6" y="318" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF" text-anchor="middle">−0.42</text>
+<text x="430.4" y="318" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF" text-anchor="middle">+0.12</text>
+<text x="560" y="286" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="600" fill="#EDF5F0">adopt</text>
+<text x="560" y="307" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">The agent misses a limit,</text><text x="560" y="325" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">the workflow meets them all.</text>
+<text x="32" y="366" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600" fill="#EDF5F0">heldfixed</text>
+<text x="32" y="385" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">0.10.1</text>
+<path d="M222.39999999999998 366H497.59999999999997" fill="none" stroke="#FF6FB6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M222.39999999999998 359V373M497.59999999999997 359V373" fill="none" stroke="#FF6FB6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="360" cy="366" r="6" fill="#FF6FB6"/>
+<text x="222.39999999999998" y="390" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF" text-anchor="middle">−0.53</text>
+<text x="497.59999999999997" y="390" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF" text-anchor="middle">+0.33</text>
+<text x="560" y="358" font-family="Space Grotesk, IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="600" fill="#FF6FB6">inconclusive</text>
+<text x="560" y="379" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">5 tasks cannot support a decision.</text><text x="560" y="397" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#EDF5F0">Add tasks, at least 6 in all.</text>
+<text x="382" y="420" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF" text-anchor="end">workflow worse</text>
+<text x="392" y="420" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#EDF5F0" text-anchor="middle">0</text>
+<text x="402" y="420" font-family="IBM Plex Sans, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="400" fill="#A8B8AF">better</text>
+</svg>
